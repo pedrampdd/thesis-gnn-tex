@@ -1,0 +1,112 @@
+\contentsline {chapter}{چكيده}{یک}{Item.2}%
+\contentsline {chapter}{پيشگفتار}{یک}{chapter*.4}%
+\contentsline {chapter}{فهرست مطالب}{پنج}{chapter*.5}%
+\contentsline {chapter}{فهرست شكل‌ها}{شش}{chapter*.6}%
+\contentsline {chapter}{فهرست جداول}{هفت}{chapter*.7}%
+\contentsline {chapter}{\numberline {1}}{هشت}{chapter.1}%
+\contentsline {section}{\numberline {1.1}مقدمه}{هشت}{section.1.1}%
+\contentsline {section}{\numberline {1.2}سیستم‌های توصیه‌گر \lr {RS} فردی}{نه}{section.1.2}%
+\contentsline {section}{\numberline {1.3}\lr {RS} مبتنی بر فیلترینگ مشترک}{ده}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}مبتنی بر حافظه}{ده}{subsection.1.3.1}%
+\contentsline {subsubsection}{\lr {CF} مبتنی بر مدل}{یازده}{section*.8}%
+\contentsline {subsubsection}{\lr {CF} مبتنی بر آگاهی زمینه‌ایی \lr {Context-aware Based}}{چهارده}{section*.13}%
+\contentsline {section}{\numberline {1.4}\lr {RS} مبتنی بر محتوا}{شانزده}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}\lr {RS} مبتنی بر دانش}{هفده}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}\lr {RS} مبتنی بر گراف دانش}{نوزده}{subsection.1.4.2}%
+\contentsline {subsubsection}{جاسازی گراف دانش}{بیست\relax }{section*.14}%
+\contentsline {subsection}{\numberline {1.4.3}\lr {RS} مبتنی بر مسیر دانش}{بیست\ و یک\relax }{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}\lr {RS} هیبریدی}{بیست\ و دو\relax }{subsection.1.4.4}%
+\contentsline {section}{\numberline {1.5}سیستم‌های توصیه‌گر \lr {(RS) گروهی}}{بیست\ و چهار\relax }{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}رویکرد مبتنی بر حافظه}{بیست\ و پنج\relax }{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}رویکرد مبتنی بر مدل}{بیست\ و شش\relax }{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.5.3}توصیه‌های بسته \lr {Bundled recommendations}}{بیست\ و هفت\relax }{subsection.1.5.3}%
+\contentsline {section}{\numberline {1.6}مشکلات در سیستم توصیه}{بیست\ و هشت\relax }{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}استحکام \lr {Robustness}}{بیست\ و نه\relax }{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}سوگیری داده‌ها \lr {Data Bias}}{سی\relax }{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {1.6.3}انصاف \lr {Fairness}}{سی\ و دو\relax }{subsection.1.6.3}%
+\contentsline {section}{\numberline {1.7}شاخص‌های اندازه‌گیری‌ها}{سی\ و چهار\relax }{section.1.7}%
+\contentsline {subsection}{\numberline {1.7.1}شاخص بر اساس رتبه‌بندی \lr {Rating Based Indicator}}{سی\ و چهار\relax }{subsection.1.7.1}%
+\contentsline {subsection}{\numberline {1.7.2}شاخص بر اساس رتبه‌بندی}{سی\ و پنج\relax }{subsection.1.7.2}%
+\contentsline {subsubsection}{شاخص مبتنی بر آیتم \lr {Item Based Indicator}}{سی\ و پنج\relax }{section*.21}%
+\contentsline {subsection}{\numberline {1.7.3}شاخص‌های مبتنی بر رتبه‌بندی \lr {Ranking Based Indicators}}{سی\ و شش\relax }{subsection.1.7.3}%
+\contentsline {chapter}{\numberline {2}عنوان فصل}{سی\ و نه\relax }{chapter.2}%
+\contentsline {section}{\numberline {2.1}مقدمه}{سی\ و نه\relax }{section.2.1}%
+\contentsline {section}{\numberline {2.2}سیستم‌های توصیه‌کننده}{چهل\ و دو\relax }{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}تکنیک‌های شبکه عصبی گراف \lr {(Graph Neural Network Teachniques)}}{چهل\ و دو\relax }{subsection.2.2.1}%
+\contentsline {subsubsection}{(\lr {graph convolutional networks (GCN)}}{چهل\ و شش\relax }{section*.28}%
+\contentsline {subsubsection}{\lr {GraphSAGE}}{چهل\ و شش\relax }{section*.29}%
+\contentsline {subsubsection}{\lr {GAT}}{چهل\ و شش\relax }{section*.30}%
+\contentsline {subsubsection}{\lr {GGNN}}{چهل\ و هفت\relax }{section*.31}%
+\contentsline {subsubsection}{\lr {GGNN}}{چهل\ و هفت\relax }{section*.32}%
+\contentsline {section}{\numberline {2.3}گراف شبکه عصبی برای توصیه}{چهل\ و هفت\relax }{section.2.3}%
+\contentsline {section}{\numberline {2.4}فیلترهای اشتراکی کاربر-اقلام}{پنجاه\relax }{section.2.4}%
+\contentsline {section}{\numberline {2.5}ساخت گراف}{پنجاه\ و دو\relax }{section.2.5}%
+\contentsline {section}{\numberline {2.6}انتشار اطلاعات}{پنجاه\ و سه\relax }{section.2.6}%
+\contentsline {section}{\numberline {2.7}ترجیح ترتیبی}{پنجاه\ و چهار\relax }{section.2.7}%
+\contentsline {section}{\numberline {2.8}خلاصه}{پنجاه\ و پنج\relax }{section.2.8}%
+\contentsline {chapter}{\numberline {3}عنوان فصل}{پنجاه\ و هفت\relax }{chapter.3}%
+\contentsline {section}{\numberline {3.1}فرمول‌بندی مسئله و مفاهیم پایه}{پنجاه\ و هفت\relax }{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}ساختار کلی مدل پیشنهادی}{پنجاه\ و هشت\relax }{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}پردازش توسط \lr {GNN}}{پنجاه\ و هشت\relax }{subsection.3.1.2}%
+\contentsline {subsubsection}{تعریف شبکه‌‌های عصبی گراف}{پنجاه\ و هشت\relax }{section*.33}%
+\contentsline {subsubsection}{معماری \lr {Gated GNN} و استفاده از \lr {GRU} }{پنجاه\ و هشت\relax }{section*.34}%
+\contentsline {subsubsection}{نحوه استفاده از \lr {GNN} در مدل پیشنهادی}{شصت\relax }{section*.35}%
+\contentsline {subsubsection}{پردازش توسط ترنسفورمر چندسری \lr {(Multi-head Transformer)}}{شصت\ و یک\relax }{section*.36}%
+\contentsline {subsubsection}{مکانیزم توجه خودمحور \lr {(Self-Attention)}}{شصت\ و یک\relax }{section*.37}%
+\contentsline {subsubsection}{مکانیزم \lr {Multi-head Attention}}{شصت\ و دو\relax }{section*.38}%
+\contentsline {subsubsection}{ساختار کلی لایه ترنسفورمر}{شصت\ و دو\relax }{section*.39}%
+\contentsline {subsubsection}{استفاده عملی از ترنسفورمر در مدل پیشنهادی}{شصت\ و سه\relax }{section*.40}%
+\contentsline {subsubsection}{ترکیب خروجی‌ها و امتیازدهی}{شصت\ و چهار\relax }{section*.41}%
+\contentsline {subsubsection}{ترکیب نمایش نشست}{شصت\ و پنج\relax }{section*.42}%
+\contentsline {subsubsection}{لایه امتیازدهی \lr {(Scoring Layer)}}{شصت\ و پنج\relax }{section*.43}%
+\contentsline {subsubsection}{تولید خروجی نهایی}{شصت\ و پنج\relax }{section*.44}%
+\contentsline {section}{\numberline {3.2}آماده‌سازی داده‌ها}{شصت\ و شش\relax }{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}معرفی مجموعه‌داده \lr {Yoochoose}}{شصت\ و شش\relax }{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}مراحل پیش‌پردازش داده‌ها}{شصت\ و هفت\relax }{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}ساخت گراف نشست‌ها}{شصت\ و هفت\relax }{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}مثال عملی از تبدیل نشست به گراف}{شصت\ و هشت\relax }{subsection.3.2.4}%
+\contentsline {section}{\numberline {3.3}جزئیات پیاده‌سازی و آموزش مدل}{شصت\ و هشت\relax }{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}زبان برنامه‌نویسی و فریم‌ورک‌ها}{شصت\ و هشت\relax }{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}معماری دقیق مدل}{شصت\ و نه\relax }{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}تنظیمات آموزش مدل}{هفتاد\relax }{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}استفاده از \lr {Adaptive Gradient Clipping (AGC)}}{هفتاد\relax }{subsection.3.3.4}%
+\contentsline {section}{\numberline {3.4}معیار‌های ارزیابی و تنظیمات آزمایش}{هفتاد\ و یک\relax }{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}معیار‌های ارزیابی}{هفتاد\ و یک\relax }{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}نحوه طراحی آزمایش‌ها}{هفتاد\ و یک\relax }{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}فرآیند ارزیابی}{هفتاد\ و دو\relax }{subsection.3.4.3}%
+\contentsline {section}{\numberline {3.5}جمع‌بندی}{هفتاد\ و دو\relax }{section.3.5}%
+\contentsline {chapter}{\numberline {4} ارزیابی تجربی و تحلیل نتایج}{هفتاد\ و سه\relax }{chapter.4}%
+\contentsline {section}{\numberline {4.1}مقدمه}{هفتاد\ و سه\relax }{section.4.1}%
+\contentsline {section}{\numberline {4.2}پیکربندی محیط آزمایش}{هفتاد\ و سه\relax }{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}بستر نرم‌افزاری}{هفتاد\ و چهار\relax }{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}بستر سخت‌افزاری}{هفتاد\ و چهار\relax }{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}نحوه اجرای مدل‌ها}{هفتاد\ و چهار\relax }{subsection.4.2.3}%
+\contentsline {chapter}{\numberline {5} ارزیابی تجربی و تحلیل نتایج}{هفتاد\ و شش\relax }{chapter.5}%
+\contentsline {section}{\numberline {5.1}مقدمه}{هفتاد\ و شش\relax }{section.5.1}%
+\contentsline {section}{\numberline {5.2}پیکربندی محیط آزمایش}{هفتاد\ و شش\relax }{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}بستر نرم‌افزاری}{هفتاد\ و هفت\relax }{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}بستر سخت‌افزاری}{هفتاد\ و هفت\relax }{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}نحوه اجرای مدل‌ها}{هفتاد\ و هفت\relax }{subsection.5.2.3}%
+\contentsline {section}{\numberline {5.3}مدل‌های پایه برای مقایسه}{هفتاد\ و هشت\relax }{section.5.3}%
+\contentsline {section}{\numberline {5.4}\lr {GRU4Rec}}{هفتاد\ و هشت\relax }{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}\lr {NARM (Neural Attentive Recommendation Machine)}}{هفتاد\ و نه\relax }{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}\lr {RepeatNet}}{هشتاد\relax }{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}\lr {CSRM (Context-aware Session-based Recommendation)}}{هشتاد\relax }{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}\lr {SR-GNN}}{هشتاد\relax }{subsection.5.4.4}%
+\contentsline {subsection}{\numberline {5.4.5}\lr {GC-SAN (Global Context-aware Self-Attention Network)}}{هشتاد\ و یک\relax }{subsection.5.4.5}%
+\contentsline {subsection}{\numberline {5.4.6}\lr {TAGNN (Target-aware GNN)}}{هشتاد\ و یک\relax }{subsection.5.4.6}%
+\contentsline {subsection}{\numberline {5.4.7}\lr {LESSR}}{هشتاد\ و یک\relax }{subsection.5.4.7}%
+\contentsline {section}{\numberline {5.5}نتایج ارزیابی مدل}{هشتاد\ و دو\relax }{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}نتایج عددی مقایسه‌ای}{هشتاد\ و دو\relax }{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}تحلیل عددی نتایج}{هشتاد\ و دو\relax }{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}تحلیل بر اساس مجموعه‌داده‌ها}{هشتاد\ و سه\relax }{subsection.5.5.3}%
+\contentsline {subsection}{\numberline {5.5.4}مقایسه مدل پیشنهادی با مدل‌های مرجع}{هشتاد\ و سه\relax }{subsection.5.5.4}%
+\contentsline {subsection}{\numberline {5.5.5}تحلیل کیفی}{هشتاد\ و سه\relax }{subsection.5.5.5}%
+\contentsline {section}{\numberline {5.6}تحلیل رفتاری و کیفی مدل پیشنهادی}{هشتاد\ و چهار\relax }{section.5.6}%
+\contentsline {subsection}{\numberline {5.6.1}نقش ترکیب \lr {GNN} و ترنسفورمر}{هشتاد\ و چهار\relax }{subsection.5.6.1}%
+\contentsline {subsection}{\numberline {5.6.2}تحلیل عملکرد در نشست‌های کوتاه و بلند}{هشتاد\ و چهار\relax }{subsection.5.6.2}%
+\contentsline {subsection}{\numberline {5.6.3}مقاومت در برابر ترتیب‌های غیرمنتظره}{هشتاد\ و چهار\relax }{subsection.5.6.3}%
+\contentsline {subsection}{\numberline {5.6.4}پوشش روابط معنایی \lr {(Semantic Associations)}}{هشتاد\ و پنج\relax }{subsection.5.6.4}%
+\contentsline {subsection}{\numberline {5.6.5}تأثیر مؤلفه‌های تقویتی}{هشتاد\ و پنج\relax }{subsection.5.6.5}%
+\contentsline {subsection}{\numberline {5.6.6}تحلیل رفتار در تکرار کلیک‌ها \lr {(Repeat Behavior)}}{هشتاد\ و پنج\relax }{subsection.5.6.6}%
+\contentsline {section}{\numberline {5.7}جمع‌بندی}{هشتاد\ و پنج\relax }{section.5.7}%
